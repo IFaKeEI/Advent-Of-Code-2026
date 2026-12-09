@@ -20,7 +20,7 @@ namespace Day3
             int squareCount = Part1(map);
             int squareCountPart2 = Part2(map);
 
-            Console.WriteLine($"Number of squares found: {squareCount / 2}");
+            Console.WriteLine($"Number of squares found: {squareCount / 2}"); // vydelit 2 protoze kazdy ctverec pocitam z praveho a leveho rohu -> jsem linej to upravit
             Console.WriteLine($"Number of squares found in Part 2: {squareCountPart2}");
         }
 
